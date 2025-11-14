@@ -1,0 +1,15 @@
+#flask(back end)
+#pandas(back end)
+#scikit-learn(Back end)
+#joblib(module for ml)
+#crop_data.csv(data file)
+#umpy(back end)
+#1st 
+#python model_train.py
+#then 
+#python app.py
+flask
+pandas
+numpy
+scikit-learn
+joblib

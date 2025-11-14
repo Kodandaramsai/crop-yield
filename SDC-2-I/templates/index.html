@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Yield Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🌾 Crop Yield Prediction System</h1>
+    <form action="/predict" method="POST">
+      <label>Crop:</label>
+      <select name="crop" required>
+        <option value="rice">Rice</option>
+        <option value="wheat">Wheat</option>
+        <option value="maize">Maize</option>
+      </select>
+
+      <label>Average Temperature (°C):</label>
+      <input type="number" name="avg_temp" step="0.1" required>
+
+      <label>Cumulative Rainfall (mm):</label>
+      <input type="number" name="cum_rainfall" step="0.1" required>
+
+      <label>Humidity (%):</label>
+      <input type="number" name="humidity" step="0.1" required>
+
+      <label>Soil pH:</label>
+      <input type="number" name="soil_ph" step="0.1" required>
+
+      <label>NDVI Mean:</label>
+      <input type="number" name="NDVI_mean" step="0.01" required>
+
+      <button type="submit">Predict Yield</button>
+    </form>
+
+    {% if result %}
+      <div class="result">
+        <h2>Predicted Yield: {{ result }} kg/ha 🌱</h2>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

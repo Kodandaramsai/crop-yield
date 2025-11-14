@@ -1,0 +1,7 @@
+crop,avg_temp,cum_rainfall,humidity,soil_ph,NDVI_mean,yield
+rice,28,450,80,6.5,0.45,3200
+rice,26,480,82,6.3,0.43,3100
+wheat,24,300,60,6.8,0.41,2700
+wheat,22,280,65,7.0,0.39,2500
+maize,30,400,75,6.6,0.47,3500
+maize,31,410,78,6.5,0.46,3600
